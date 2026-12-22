@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010"><meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>影视静帧参考平台 · 场面库 · Cinema Reference Vault</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0iI2VmYmE3MSI+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMSA2SDM5VjM0SDFaTTUgMTBWMzBIMzVWMTBaIi8+PHBhdGggZD0iTTggMzAgMTggMTBoNUwxMyAzMHptOSAwIDEwLTIwaDVMMjIgMzB6Ii8+PC9zdmc+Cg=="><link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script><script defer src="frames.js"></script><script defer src="app.js"></script></head>
+<body>
+<header><div class="wrap head">
+<button class="logo" data-page="home"><img src="assets/mark.svg" alt="" width="37" height="37"><span>场面库</span><small>SCENE VAULT</small></button>
+<nav aria-label="浏览方式"><button data-page="home">精选场面</button><button data-page="scenes">全部场面</button><button data-page="films">影片索引</button></nav>
+<div class="actions"><button data-page="saved" id="saved"></button><button data-about title="关于场面库" aria-label="关于场面库"></button></div></div></header>
+<main>
+<section id="feature" aria-label="精选场面轮播"></section>
+<div class="wrap">
+<div id="heading"></div>
+<section class="tools" aria-label="检索与筛选"><div class="field"><span id="magnify"></span><input type="search" placeholder="搜索片名、导演、场面关键词" autocomplete="off" aria-label="搜索片名、导演、场面关键词" id="search" maxlength="100"><kbd>⌘ K</kbd></div>
+<div id="filters"></div><div class="views"><button data-view="grid" title="网格视图" aria-label="网格视图"></button><button data-view="list" title="列表视图" aria-label="列表视图"></button></div></section>
+<div id="summary" aria-live="polite"></div><section id="results" aria-label="浏览结果"></section>
+<div id="end"></div>
+</div></main>
+<footer class="wrap"><span>场面库 &nbsp; / &nbsp; Cinema Reference Vault &nbsp; · &nbsp; 董墨涵</span><button data-about>关于项目与图像来源</button></footer>
+<dialog id="details" aria-labelledby="name"></dialog>
+<div id="toast" role="status"></div>
+</body></html>
